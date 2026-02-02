@@ -1,0 +1,30 @@
+
+---
+ar_internal_metadata:
+  columns:
+  - key
+  - value
+  - created_at
+  - updated_at
+  records: 
+  - - environment
+    - development
+    - 2026-02-02 21:39:25.568521000 Z
+    - 2026-02-02 21:39:25.568526000 Z
+
+---
+books:
+  columns:
+  - id
+  - title
+  - created_at
+  - updated_at
+  records: 
+  - - 1
+    - something
+    - 2026-02-02 21:42:21.904632000 Z
+    - 2026-02-02 21:42:21.904632000 Z
+  - - 2
+    - something else
+    - 2026-02-02 21:42:46.963211000 Z
+    - 2026-02-02 21:42:46.963211000 Z
