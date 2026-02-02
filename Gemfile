@@ -40,7 +40,7 @@ gem "thruster", require: false
 # Use Active Storage variants [https://guides.rubyonrails.org/active_storage_overview.html#transforming-images]
 # gem "image_processing", "~> 1.2"
 
-gem "concurrent-ruby", "1.3.4"
+gem "concurrent-ruby", "1.3.6"
 
 gem "yaml_db"
 
